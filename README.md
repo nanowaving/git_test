@@ -1,3 +1,3 @@
-# test
+# Git 学习仓库
 
-This is a test repository.
+📖 [GitHub 新手操作指南](./GITHUB_GUIDE.md)
